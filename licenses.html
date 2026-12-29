@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pocket Doom licenses</title>
+  <link rel="stylesheet" href="css/app.css">
+  <style>
+    html, body { overflow: auto; height: auto; touch-action: auto; user-select: text; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+    a { color: #e0a24a; }
+    li { margin: 8px 0; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">Back to the game</a></p>
+    <h1>Licenses and source</h1>
+    <p>Pocket Doom is a browser shell around an open-source Doom engine and freely redistributable game data. No commercial Doom WAD is included.</p>
+    <h2>Engine</h2>
+    <ul>
+      <li>Doom engine source © id Software, released under the GNU General Public License.</li>
+      <li>Portable port: <a href="https://github.com/ozkl/doomgeneric">doomgeneric</a>, GPL-2.0. Vendored source is in <code>vendor/doomgeneric</code>.</li>
+      <li>Browser platform layer, touch controls, and the page shell were written for this app. The engine change is limited to skipping the blocking screen-melt wipe so the page stays responsive.</li>
+      <li>GPL text: <a href="licenses/GPL-2.0.txt">licenses/GPL-2.0.txt</a></li>
+    </ul>
+    <h2>Game data</h2>
+    <ul>
+      <li><a href="https://freedoom.github.io/">Freedoom: Phase 1</a> 0.13.0, <code>freedoom1.wad</code>, BSD 3-clause.</li>
+      <li>SHA-256: <code>7323bcc168c5a45ff10749b339960e98314740a734c30d4b9f3337001f9e703d</code></li>
+      <li><a href="licenses/FREEDOOM-COPYING.txt">Freedoom license</a></li>
+      <li><a href="licenses/FREEDOOM-CREDITS.txt">Freedoom credits</a></li>
+      <li><a href="licenses/FREEDOOM-CREDITS-MUSIC.txt">Freedoom music credits</a></li>
+    </ul>
+    <h2>Your own WAD</h2>
+    <p>If you pick a WAD from this device, it is stored only in this browser and is never uploaded.</p>
+  </main>
+</body>
+</html>
