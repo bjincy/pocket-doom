@@ -1,0 +1,1412 @@
+{
+ "freedoom_url": "https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 1614,
+   "sha256": "a01a6fb2778df7d2677881ab5fcaef45be671ebd560070d0382db8d53f68e3bd",
+   "kind": "text"
+  },
+  {
+   "path": "css/app.css",
+   "size": 8311,
+   "sha256": "8bacb451bacd49d4fb14859f85d7f2dbdecf796393073d48f9ffe15b380e3698",
+   "kind": "text"
+  },
+  {
+   "path": "engine/build.sh",
+   "size": 1920,
+   "sha256": "362f25add639574729023c578e40f91ff2e93082274d373c3ffc8d5eff5aaa41",
+   "kind": "text"
+  },
+  {
+   "path": "engine/doom.js",
+   "size": 66967,
+   "sha256": "72ae2ecf06baa9daaa0eb8ef4f8d3e6385dcd2b87656927826f45e58a4c1452f",
+   "kind": "text"
+  },
+  {
+   "path": "engine/doom.wasm",
+   "size": 378094,
+   "sha256": "54604bc87e10c230a595bfe48e79270e5225fe5927fea3a302efb53452ae364c",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/engine/doom.wasm.part1.b64",
+    "deploy/encoded/engine/doom.wasm.part2.b64",
+    "deploy/encoded/engine/doom.wasm.part3.b64",
+    "deploy/encoded/engine/doom.wasm.part4.b64"
+   ]
+  },
+  {
+   "path": "engine/doomgeneric_web.c",
+   "size": 5454,
+   "sha256": "6c52816b41e02669f7f2f4bb67a4d8ac40d53523c3f5b7c05100219e2e5a83ee",
+   "kind": "text"
+  },
+  {
+   "path": "engine/shim/SDL_mixer.h",
+   "size": 173,
+   "sha256": "ef384291c12b0de8b4900df42f00ce70454ac8115999092b6548a39f0d7df6ee",
+   "kind": "text"
+  },
+  {
+   "path": "game/freedoom1.wad",
+   "size": 28795076,
+   "sha256": "7323bcc168c5a45ff10749b339960e98314740a734c30d4b9f3337001f9e703d",
+   "kind": "freedoom"
+  },
+  {
+   "path": "icons/apple-touch-icon.png",
+   "size": 605,
+   "sha256": "980fb3c0db0b9ed49811d917308954f157d4acdce2a191343f225e19ea92d677",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/icons/apple-touch-icon.png.b64"
+   ]
+  },
+  {
+   "path": "icons/icon-192.png",
+   "size": 691,
+   "sha256": "c3afd714e8f7e448ace6ca4683c6db54e1fac2cf5d352af2a6a4b2e54f2e9798",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/icons/icon-192.png.b64"
+   ]
+  },
+  {
+   "path": "icons/icon-512.png",
+   "size": 3325,
+   "sha256": "c0d0a0de76db742c66d9513dec7348463f27558548a57211679dbae6a351da7e",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/icons/icon-512.png.b64"
+   ]
+  },
+  {
+   "path": "index.html",
+   "size": 4433,
+   "sha256": "b8e7d81f611c97a95ca09b5ada5555f369f593a82eed543f55c8a494551755e4",
+   "kind": "text"
+  },
+  {
+   "path": "js/app.js",
+   "size": 27043,
+   "sha256": "1a9d2bd55da1bf7be54c23cd8b459734dc42500a17117d9b97b2f84bd841b5f8",
+   "kind": "text"
+  },
+  {
+   "path": "js/audio.js",
+   "size": 11365,
+   "sha256": "dc51a8cc310f607885ef90807a6fc09788afe4e43c0a7df2118bf0158e0e0718",
+   "kind": "text"
+  },
+  {
+   "path": "licenses/FREEDOOM-COPYING.txt",
+   "size": 1644,
+   "sha256": "7c62f2c520769c798774f416637eec4921e5f0aafdac1245ae7c8a8cf65fe102",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/licenses/FREEDOOM-COPYING.txt.b64"
+   ]
+  },
+  {
+   "path": "licenses/FREEDOOM-CREDITS-MUSIC.txt",
+   "size": 9388,
+   "sha256": "2bb77677bbc4e587bba44ccb6514ee0f5397c7bb8ae9580b9188d3d6a57c0a31",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/licenses/FREEDOOM-CREDITS-MUSIC.txt.b64"
+   ]
+  },
+  {
+   "path": "licenses/FREEDOOM-CREDITS.txt",
+   "size": 15872,
+   "sha256": "72364333d295c598d75ef9553d3b3661ad0b60e27271c87b7637c74b2f46918a",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/licenses/FREEDOOM-CREDITS.txt.b64"
+   ]
+  },
+  {
+   "path": "licenses/GPL-2.0.txt",
+   "size": 18092,
+   "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+   "kind": "text"
+  },
+  {
+   "path": "licenses.html",
+   "size": 1984,
+   "sha256": "9d6e29ac549936a7f89f7761143e77e49181f236b047cf8035fc83a5031c32c5",
+   "kind": "text"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "size": 542,
+   "sha256": "59b8e376b058ce3d3772560dc4ec9cdcf0bf9070c7cd81836c32e2bea1828269",
+   "kind": "text"
+  },
+  {
+   "path": "og.jpg",
+   "size": 94672,
+   "sha256": "a7ab186bdf6375823b78d65c6c82c9e07f6a6b5c0938770db5eb494ea25cbcb4",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/og.jpg.b64"
+   ]
+  },
+  {
+   "path": "sw.js",
+   "size": 2463,
+   "sha256": "0e1e81309fca769578e72108aa8c52bde52c5fc592c6e2458f1e375fda60ec3b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/LICENSE",
+   "size": 18092,
+   "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/README.TXT",
+   "size": 3868,
+   "sha256": "48e841db2b6f44faf87754e8629535ec2d3a25c6aa1cab05774f5cf05269efad",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/README.md",
+   "size": 2028,
+   "sha256": "56f0c309866be4de8469555b78c6adbbea878ead302fa415eb9fc668cd5188db",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile",
+   "size": 1659,
+   "sha256": "c4c0554b033efd5a357dbe6ab3095e0861b897c06c624da5da62d13fd0ac2d3d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.djgpp",
+   "size": 1890,
+   "sha256": "95d1c6d161047f0d97290ab0065c6cc52336ac644da1ddbc40aebc1ed4f22dee",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.emscripten",
+   "size": 1688,
+   "sha256": "59e0206aa05b3b94f7450988c3eb24ab52d44721b7d0138a02f321b53a930c3c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.freebsd",
+   "size": 1646,
+   "sha256": "306caf38ed22346c7e2ae482ba2ffd06d018996673f053580c3f51c35fc0ab2f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.linuxvt",
+   "size": 1595,
+   "sha256": "45007a3c1270f28320c5b5eaf50fa6b14b1dafcb33c8c23706b1975457a2701a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.sdl",
+   "size": 1643,
+   "sha256": "ed7902611ee571ca633da3b694b50b29e2ebf294399f746e37787626648d4aa2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.soso",
+   "size": 1589,
+   "sha256": "0bfd20701e679d9ea019e876554ef7740977a4e6ddc96343f3d72e0ac48893d8",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.sosox",
+   "size": 1771,
+   "sha256": "a113dc6ebd0ce2abbe8481b781ee02cbd6d3cf19a3d72ab7813c1782d0c65ced",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/Makefile.win",
+   "size": 1612,
+   "sha256": "f475fb2325b3dc13209d846f89771230e819be281860d1884b964195f9cd2b2e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/am_map.c",
+   "size": 27807,
+   "sha256": "4d62b1c824f161f84efdc6fb7dfd3c02123a532f28f5296e0eef9c79778aee65",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/am_map.h",
+   "size": 1243,
+   "sha256": "1755affedbe06d36901c5d4754f931ddd214f28ac6625706eb56533925f4651d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/config.h",
+   "size": 2801,
+   "sha256": "3fcfe210bf24702f25de2e72ca2bd0c7bdb20b23cb412ffddad15fcacf2031d7",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_englsh.h",
+   "size": 21755,
+   "sha256": "a87f7d2d4693bdae0e0f8bf81918fe19bd78742d28ee4bfc3c7a92759d73c06a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_event.c",
+   "size": 1427,
+   "sha256": "f06d11316e62d26f8d4687103d77e88ec92e2273b5dedcd798136496ba8e9004",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_event.h",
+   "size": 3186,
+   "sha256": "e42a92f9e8bbd27c3f810acc5d50929d9329019240b41af13fc886815ead2a64",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_items.c",
+   "size": 1868,
+   "sha256": "57796c266d224c2cab69f9c8c9fae564d4161f04e2f859a80062675ada61e23b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_items.h",
+   "size": 989,
+   "sha256": "f251ed3bcdd5b15250db5c38c6b52996bc684c88802ff87dbfe5b4859d59dab4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_iwad.c",
+   "size": 18889,
+   "sha256": "9723efdc547f3739e26b72232b80e36c37c9f685795c3990cb696a7103daf88a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_iwad.h",
+   "size": 1636,
+   "sha256": "b9fd8c8bd82d8e2f6952ee7645e221c42ba7c3f1793939a7596067ec1bc68396",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_loop.c",
+   "size": 16671,
+   "sha256": "e93f84c7794f2fce9da0c4c96173fa2eec9d48e6a0c31daade9c48a1d2af35ea",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_loop.h",
+   "size": 2365,
+   "sha256": "27cc9f6611fe6273b39e3e780d44f9f25bc61937e5f1f62711229568af311a8c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_main.c",
+   "size": 44507,
+   "sha256": "ac61e4c26ac6171403b9c68d8568f2a9e4c529199a467cdc50b4d8ab8c1c9200",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_main.h",
+   "size": 1015,
+   "sha256": "93d04e541a63430da34396b546b4561867b60fe72a21ee7cf382159c8dbac421",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_mode.c",
+   "size": 4865,
+   "sha256": "4db5e599badeb809b8f1bcdf0ce483dcd704cdbc1abdb3fbdba447cda150ea0d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_mode.h",
+   "size": 2942,
+   "sha256": "809224d5ab46b4a29be0ea2d82f3cbbd9eea6e476a38441f3aa42bb0f99b08e4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_net.c",
+   "size": 6704,
+   "sha256": "dd6cbd6e3ebc379bcdfca2e02e2bf0a5a3bfe8c1945a920f8c8dacac9fc45890",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_player.h",
+   "size": 4457,
+   "sha256": "349de25b7ba47532507556f8ac4f2f218891f36b1c4647defaee03ae4b85d6fc",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_textur.h",
+   "size": 928,
+   "sha256": "7500fb01de1fe637e05110a0aa189425979bddf0de327a31527434418f4d3efc",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_think.h",
+   "size": 1481,
+   "sha256": "a500e07ef47fd0e1ab24d34f5df24e7a59c7ad1b657f67c9c977704b72cef08b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/d_ticcmd.h",
+   "size": 1544,
+   "sha256": "96bebe68c88b81a8fb35bfb6e8d74870d792107e1ceabc1c69069ed257aff851",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/deh_main.h",
+   "size": 1493,
+   "sha256": "de68692339596b59f8903e41ce88842d79bef3c92d3995f4d68f9056f90ecb9e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/deh_misc.h",
+   "size": 3071,
+   "sha256": "cf07e29421704d2491f53cc3e055e367c6aaecce2baa9759e9bcace21e657cb2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/deh_str.h",
+   "size": 1195,
+   "sha256": "2387262e1fd9751575be33659145dfc900d7525587e267b3dab5c63c7daa5ac0",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doom.h",
+   "size": 1738,
+   "sha256": "09f5e81390611c078348327489b08e4eda85306c83dc2c2a764406b2e0abf51d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomdata.h",
+   "size": 4679,
+   "sha256": "a258ffd069833b0c81a132c4db74fd9121e1815267b309c2b3b5dc501971a3eb",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomdef.c",
+   "size": 803,
+   "sha256": "56e23ec1235d7478f64577ac349f9fad92a9fe6f77a0197630d6319f0838b02a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomdef.h",
+   "size": 3114,
+   "sha256": "87eaafe4d3366fe89924c8649c45b91fe89b6780a17f655e90c8a1d77b318a77",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomfeatures.h",
+   "size": 1020,
+   "sha256": "01fd54d8060c650933f1d65c90fbd04355637b9ec66108e65cda0ef1bba4b929",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric.c",
+   "size": 390,
+   "sha256": "5d1cc5ea8b4daf4bb470f681b365f393d11fe077ecb36ea3230865a757472656",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric.h",
+   "size": 793,
+   "sha256": "d24861dd7aa75d283226724f710ae4226839898bc61b986a0602df7df19df148",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric.vcxproj",
+   "size": 14527,
+   "sha256": "6b6fb3d0b50f1a478a4f1093c897adff685fb6d12d5dde9708db78c9bf6ad683",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric.vcxproj.filters",
+   "size": 16810,
+   "sha256": "aa15faffac79a4c95c4e44f850446a2a1ae38e3236c8fb4b63727166ec3856c6",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/vendor/doomgeneric/doomgeneric/doomgeneric.vcxproj.filters.b64"
+   ]
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_allegro.c",
+   "size": 8107,
+   "sha256": "01099e40148e07b6bad00a4f4f5b77a8d145c68cf82964d08f58c607aa57dc1a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_emscripten.c",
+   "size": 4214,
+   "sha256": "a95ffca364abea76c8729694fe20eaffc1d1790d7d0affd290051852d6e8ccfe",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_linuxvt.c",
+   "size": 12713,
+   "sha256": "2e76ff582626c5d480280501b4e23d2459c12809aec02a7b76aeefaf6c438d90",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_sdl.c",
+   "size": 4478,
+   "sha256": "d1d323309d192b978cb86d98811233987ef17f507f1c9c9968b34891c7fb20d7",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_soso.c",
+   "size": 5437,
+   "sha256": "f78fc52d7e00439a00c84bb53c3556b36400bd1d1db14eb880cf171da82eb069",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_sosox.c",
+   "size": 6184,
+   "sha256": "ff244f7719d182a6222eacf4ce0dff1e24947fe972dc24838d6450c586d637e5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_win.c",
+   "size": 3739,
+   "sha256": "591671e0b80a50289c0aec9aeb460f2296bde8a1a589971b96d59ef9c5b2fa0c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomgeneric_xlib.c",
+   "size": 4582,
+   "sha256": "e7c06b4f6c41ab083501bc6196ac6249d4cb1d9f04f92a792008561ac9ccb09f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomkeys.h",
+   "size": 2604,
+   "sha256": "9bacfdc85b2003913b8a571c0762226d07e5e303dbdaa6c64887a194a4279ba2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomstat.c",
+   "size": 959,
+   "sha256": "fa9332d64d0278e8eaa1481e18175b5b06d012af9e3f56a72edf823401a473bc",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomstat.h",
+   "size": 6786,
+   "sha256": "a4c71dc810f4ac7b23a881a03566b4427356f7d59de37d5ddd38b43069c1f1a5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/doomtype.h",
+   "size": 2544,
+   "sha256": "17467a61fe3bb8b3c40a9173430213deea2d69a4f2ddbf0c7fc89bd180008827",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/dstrings.c",
+   "size": 2303,
+   "sha256": "9804ceaafe342d4a12d0ce52a1f882f84e1d8d62482bd8edf914bec8f4d6fb84",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/dstrings.h",
+   "size": 948,
+   "sha256": "81e8527b9264b1271fe7ab0737a359d24fb1f4052994ac3aea9a98c7a3a651c7",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/dummy.c",
+   "size": 1995,
+   "sha256": "fe10b9869685fd586d5641883405531b3694d4ff6f9e6b800c4d3a43710d65fd",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/f_finale.c",
+   "size": 14691,
+   "sha256": "ac5ea9aff7dc47a8621e014b9f65ff91ac5cf8cdc1dcdaa855bbd5e3acc00861",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/f_finale.h",
+   "size": 918,
+   "sha256": "8b1d4777e91f0f8be1c97475698701e0f17013d00c394cb6a2cfbb87f46b9d62",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/f_wipe.c",
+   "size": 5076,
+   "sha256": "60969b7843a0eb0483f549abff2c4fcd20ccfeafc5ace8817836d1e895819fa0",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/f_wipe.h",
+   "size": 1163,
+   "sha256": "e3e769803e2998aab83a6f98634654ce76f9c51aa6c7c551c4489deac5a2e041",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/g_game.c",
+   "size": 53214,
+   "sha256": "88d13781006089e80f8d1e4c1bea9fe6934f1314c290a1f379fc8155c3268123",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/g_game.h",
+   "size": 1916,
+   "sha256": "b808b2ca10e734e22bef8591b0124d9ff4a4ef808ac12a6170189b4ef96c0c90",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/gusconf.c",
+   "size": 5745,
+   "sha256": "4efa93fb1d49a1c8d8c4f0cefee09066da9cd59159f868fd9658a064898d516a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/gusconf.h",
+   "size": 800,
+   "sha256": "beec7b7cceabc46ecf932ed584c85cbb68acb6dff7776f4df8586b35054afa58",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/hu_lib.c",
+   "size": 6244,
+   "sha256": "fa6fa03cab0645248aeb16400ced25f9b8d52cadb9bf988ec9a6e2dcac228018",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/hu_lib.h",
+   "size": 3630,
+   "sha256": "6ce06bc30e0275d8c77ebbf1b70d581f93594ead3efd2a0d84dcc8d00394fea5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/hu_stuff.c",
+   "size": 12234,
+   "sha256": "726c8fa2a23a4da67b87b312156d9b04472c9cf966f210031e6924d46865ce0f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/hu_stuff.h",
+   "size": 1342,
+   "sha256": "b7c9078a1eac5ccfc0e70ca691490ece0dae6171c28e315f4ece12ccff60cee5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_allegromusic.c",
+   "size": 5401,
+   "sha256": "ba9b072bb1162f3435ca9b2ff8420fe03ce2b61adfbc756dfee302d7316d1792",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_allegrosound.c",
+   "size": 9047,
+   "sha256": "8570343be57fba9ff76b7eb6ce977cb96058fc861f450c8418443353ee14d81b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_cdmus.c",
+   "size": 4282,
+   "sha256": "6573cbb850e268671c21f9278fd0f3a5bb3c4bd31801e2231c649a334145902a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_cdmus.h",
+   "size": 1351,
+   "sha256": "e0024e794a5e507c476b011a23770726c940e211c7c9603452d3bd156db47c30",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_endoom.c",
+   "size": 2097,
+   "sha256": "4fd3d8b7b8959512b6742cb922b3a637f137ab64dd00c1811f146a18db80b590",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_endoom.h",
+   "size": 811,
+   "sha256": "54834211849d212b3aec65b03ff8a8906f0b1f1985d334188eaad8990af73e4c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_input.c",
+   "size": 7975,
+   "sha256": "c7cfc91d1edaefd66395f9293fbef5050ea2ad367fd9acc2afd4b4cbf213daa4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_joystick.c",
+   "size": 8015,
+   "sha256": "01f52e0e986dfe3114e97a388f977a01d74e9bd16a454a57df58d6ecaeb7d519",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_joystick.h",
+   "size": 2511,
+   "sha256": "1980f8481b417416d048ad03968058f0ff0cce9700e10f1bafd8e965190a80d1",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_scale.c",
+   "size": 32663,
+   "sha256": "f9dad27d7cae5ca6a63c87570c359d40e35002fb499c7d8a2e58ebb291a93e92",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_scale.h",
+   "size": 1606,
+   "sha256": "23d43b89fea35c33ee14959643441dafe2ba478b66f0d9c25af170abf27d203f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_sdlmusic.c",
+   "size": 30305,
+   "sha256": "6847ea7539ef7b7d6cf7a7e58bdb252b97e725e41f92db6a50ce5b858868c96d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_sdlsound.c",
+   "size": 26084,
+   "sha256": "56a39689d5803708e8eaaec1481bb0bcec3279de5493116530033fca76bcb8b6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_sound.c",
+   "size": 8351,
+   "sha256": "715918bc37b927c9426f37c3565d58d0f9f7bb517791b88b673820cc768572ee",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_sound.h",
+   "size": 5614,
+   "sha256": "b0a63a0fb482e767aa7812f5f7db3c66883feda084a30ec59abda10abc314a5e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_swap.h",
+   "size": 1820,
+   "sha256": "b8e773577839ccb51c0c9bf7232e9c174ec32e44c9573b1b38cc3337e2d0ad45",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_system.c",
+   "size": 12664,
+   "sha256": "e547a31d179f5aeb3a377f4d4fe22d46d212e737d2dedde8b64b0d253a4d71f9",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_system.h",
+   "size": 2140,
+   "sha256": "19084cfd6ffb7b69516cb62916c2a510ace67545f17dd6fb673be848f1d81d9e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_timer.c",
+   "size": 1604,
+   "sha256": "cf59e0db8d0ce9cefeb22643141a8983cea3668f16bae2bf009c58979c3b5cb3",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_timer.h",
+   "size": 1038,
+   "sha256": "39449001def04dbd4984be2ea42ed48e3a4ba1e0b10fdb43e43d9e18b23f5081",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_video.c",
+   "size": 11235,
+   "sha256": "8b9e1998f344f8af78d904a3e806817733fd0defcf6d54368b03f5c1f61a2eed",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/i_video.h",
+   "size": 4803,
+   "sha256": "c3321fc943e421a9a889509b7a2a7ee5b6a848c8fee4ecaab746c66588c15a3d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/icon.c",
+   "size": 18782,
+   "sha256": "d1fc9187565142fb687830b151b63190c47ad4220210661dbe98edb0f74c068f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/info.c",
+   "size": 139548,
+   "sha256": "43ed8b32ecd053e26b485a5443d8c11d4cf302377d5f62655d302964c90e2a0f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/info.h",
+   "size": 21728,
+   "sha256": "7ddb348b1f09c500446fb7e8c1e6dd3eec715f3a01e1fdee211ad3b0ec9516df",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_argv.c",
+   "size": 5223,
+   "sha256": "7fb6bde5640bcce06a92cfc96bfab58c39a172d55823c7f7fae62864996f8da6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_argv.h",
+   "size": 1222,
+   "sha256": "f6e755d39f0edb6654625e11f328ae1cfa66f0898da57202eeebeda49bf8dd85",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_bbox.c",
+   "size": 1108,
+   "sha256": "89b9abb5d7b112e1d49052a7936020503d884e7368729dbf079439d2efd2b900",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_bbox.h",
+   "size": 961,
+   "sha256": "6290e396400b65a87c9c14eddb04c455c64381f116b9784870e5162cfb6d1857",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_cheat.c",
+   "size": 2171,
+   "sha256": "4d68a9eaa79bfdf4efad2f92246aaff7d067c3b5aa4aecc06902ea98ae76cdb7",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_cheat.h",
+   "size": 1277,
+   "sha256": "30ae07736b39f44b57edbcd9c4b861dcd6d81cede100aa7c3c6c85648af05ab2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_config.c",
+   "size": 46812,
+   "sha256": "9ee5543597647fdbd182019769d15e12ca54d930595885a520344adfd041c6d6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_config.h",
+   "size": 1213,
+   "sha256": "002679e7cd0e9a5aeeede9e57fa9052c8f18e34e8273bd47b34ef878c95714eb",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_controls.c",
+   "size": 12542,
+   "sha256": "8b85c59a9af0cf2d698e6ed1fa0796e4759ca94fa7bae94c853b775cb9584718",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_controls.h",
+   "size": 3925,
+   "sha256": "089b36825ad0f49957990f52fc10fd3c4b2404b7822bf3051b0a69b297ea8f7b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_fixed.c",
+   "size": 1142,
+   "sha256": "d5e13eb7d84416055a5981b8c9bf6495821795626114de40d9b1d4ca36bdc544",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_fixed.h",
+   "size": 908,
+   "sha256": "0928f51e77d3d9dadcd8593821e5c3788a82144e3d74ad40414e87d82cd28c70",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_menu.c",
+   "size": 39303,
+   "sha256": "d8cf0f46692ce17301511bd5b4163d3985c309afd34265f9cedf17c13a08b9d2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_menu.h",
+   "size": 1473,
+   "sha256": "bd8d8c0c6d3f759a5bada0b2a8210c4242b5a46fa0f85439eefa0c425ae31d23",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_misc.c",
+   "size": 10678,
+   "sha256": "fbd40d5fb82ed3a315841d7bb4a2fea60971993597fb9908ff7c69d576028cb3",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_misc.h",
+   "size": 1796,
+   "sha256": "5e35de7b90304c2ef4a88dd4f4f672addb9062ced9b6f98566d253177b8cab7c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_random.c",
+   "size": 2402,
+   "sha256": "5be0ddef0e84bd3e4789e4d6311d979263b8da43a32f30403b9e6d08bf070fea",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/m_random.h",
+   "size": 909,
+   "sha256": "f9d5a08dc6dcab13c22c8bb20a65e70ff42b35623dee81c0d2f363b595c2b612",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/memio.c",
+   "size": 3617,
+   "sha256": "29619ef12147ce4f66ac54ef05c59c7e2c0e792d851f9d1921837c1dc7a165b1",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/memio.h",
+   "size": 1206,
+   "sha256": "3dff35a40b042f831d0b2505b6238c8ff96663ea527aae3614d23ee1870fcc92",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/mus2mid.c",
+   "size": 17640,
+   "sha256": "47f7f8ffb9785774b19a24d034222a1fcbc6a90a40e0ed75dd3d80efd6f01b3b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/mus2mid.h",
+   "size": 167,
+   "sha256": "5c0543485225e396f77e1707b033d4e679e950b1af1f3ad8f05d4bc274ee75ac",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_client.h",
+   "size": 1619,
+   "sha256": "76d382f79cd596e99cedfc1e8ea50d472aa3ed03cc5ac734ef3e5effc9a8dfff",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_dedicated.h",
+   "size": 704,
+   "sha256": "d842253025919a48f3c314f354450dd64ef31448912e6ed86ab2a75f33add287",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_defs.h",
+   "size": 5916,
+   "sha256": "a35b30a1e248fc28f190113794f9c11c3d991a196ad11a31cd2dd9717160247a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_gui.h",
+   "size": 830,
+   "sha256": "da25eac4d1e2e6e18d05039f3830dda814e81cbad4bf1af4f8fd9c1d5e7297c3",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_io.h",
+   "size": 1251,
+   "sha256": "50d07149d4603b20b4477443e88adac8ba72303a190253d7d1fede4901db64bf",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_loop.h",
+   "size": 821,
+   "sha256": "6b2517390fda6c5a71b4db7cb8de885de685960d8d469e750712712434c0a998",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_packet.h",
+   "size": 1527,
+   "sha256": "3386dce3169cb8a5ad37cccc010b64bf8a66eb36d847eb55d38c5554af10ffec",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_query.h",
+   "size": 1515,
+   "sha256": "2c1a1be246d9b560683b2ef56719b6b6b3958f62819a033bb3a35dedf724d60f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_sdl.h",
+   "size": 742,
+   "sha256": "73c88c6ec8ffad3a30583a48e1ace2ff186d4b5bb08061776c0fd01ec81ca51a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/net_server.h",
+   "size": 1108,
+   "sha256": "33437f02e5ce1b5cb2cc3fef790512f75b3afb1b14a90bf92378738c54af3cef",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_ceilng.c",
+   "size": 6053,
+   "sha256": "20c58a9336c44f61d42f5b57bcab08f866889776083365850b34cc24a90f7017",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_doors.c",
+   "size": 16417,
+   "sha256": "429bc5c7446caf4c95bfc0ac8a6c4f9892f88e9f4615fa02103f180a3dbb4178",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_enemy.c",
+   "size": 37354,
+   "sha256": "0043c0fa6107ddd001737e5da25d80c3d8c606769710d25a9fa064661cd6a7d3",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_floor.c",
+   "size": 11290,
+   "sha256": "8bc68d1f1bea828aa72ef09213addebd946483e07886ca7e51457c95e87a4ec8",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_inter.c",
+   "size": 18939,
+   "sha256": "2b8f7c1c38feefd296406438820ddb7fb13c09c2b3cb5a78ee030b7838f318ba",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_inter.h",
+   "size": 708,
+   "sha256": "83b5c68164306ca2b51675d9753e118ca854a2eadc56c2c9e5bdf4b9bdd83cb4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_lights.c",
+   "size": 6512,
+   "sha256": "f0aebf42466c7995f7d84faac28bee1abd25cb83e76f668edb7a24b77311ed91",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_local.h",
+   "size": 6408,
+   "sha256": "f9c74f3ec882f4f759653fd96bdece15c83b4bbafa9baf47a3d86ae56d72ce1d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_map.c",
+   "size": 31710,
+   "sha256": "7e39f8a82c7a7b3de34845a28ac14ea8252509ed6af2ba280f1ba5d9d050c3e4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_maputl.c",
+   "size": 20059,
+   "sha256": "46b752624ae6686fffab2493c121f42eaa29816eb9bb487689ca6dd79a9373bc",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_mobj.c",
+   "size": 21322,
+   "sha256": "c80a7063eb28fe1461a2b40845d48405fddfeea06fbaf2fd30cec88e689f070d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_mobj.h",
+   "size": 8672,
+   "sha256": "b54b339339a442f52412a6828b3749306c7841550849299f1f7d272ea323e168",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_plats.c",
+   "size": 6375,
+   "sha256": "9fd0e8bfdeced8ef16a46694b3d3159cf110e499c3a4ef7ce68e9b8c12f7f2dc",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_pspr.c",
+   "size": 16908,
+   "sha256": "0d8b0f8a285d6533e81bc4fbaeeb18a6ab4bb305d547e81ae3853a462e5c9a1e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_pspr.h",
+   "size": 1548,
+   "sha256": "eee47f10c539d4c27b4b72bddfe5d83b2f317c14aa3d92eb5f9d1f993838ef6d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_saveg.c",
+   "size": 36266,
+   "sha256": "00618c964bea7664fef9f6b15e76f5b6d8766d7bebb4e0e979f0c2e4d8289cb5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_saveg.h",
+   "size": 1569,
+   "sha256": "1fb50d63262bd64046c3553d4a2f3e5913878c792338d0ae77934ce59bcd1ee4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_setup.c",
+   "size": 19002,
+   "sha256": "e6735d36ac04a58c77467776d96ab2fa0f8234fd00c522cf7484ed1510abe3c0",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_setup.h",
+   "size": 865,
+   "sha256": "b694051e5a6981cfd5800c4f6a64484553172c4587148b5354c5db082af46dc9",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_sight.c",
+   "size": 7178,
+   "sha256": "9435efa2f2d2755c64155b3a490ead7587838bc32a8d081d45b64c3d45836271",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_spec.c",
+   "size": 29251,
+   "sha256": "7b79a0d9972f0866ab0f1a0cdcbf377ca28851d1d2139e8651037808eaca276e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_spec.h",
+   "size": 9364,
+   "sha256": "0215f64ac43834fd292bc32003f84e6b195f9fb0ab30d0b6cb7fad04fdf78109",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_switch.c",
+   "size": 13307,
+   "sha256": "e7621d563f384a2e228644612a59702c7cd0f5c7ed88fa8f69a09098c062c236",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_telept.c",
+   "size": 2868,
+   "sha256": "5d0eb86e2620c7f58d9ce106ba85ffe331e7fe0886f7e3955d7e321a452551ee",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_tick.c",
+   "size": 2799,
+   "sha256": "824179765df5de9c3c93a420b606cad7aa48ccbd393bd4ce22f7fba9d9d54a19",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_tick.h",
+   "size": 797,
+   "sha256": "558c6879d9fb461ae1bf0f3e42f492fcdf4c7291e1795f9a283add8f78149567",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/p_user.c",
+   "size": 8151,
+   "sha256": "617d5ffdd3e67770415d26d370e24bde8afcf525d46510c63753de3c4e648fe2",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_bsp.c",
+   "size": 11028,
+   "sha256": "08197bf2685b9c9467af4483517e4842396889504a7311506ff0c73b8f56f371",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_bsp.h",
+   "size": 1369,
+   "sha256": "fc1adc08614fd463384c8af565e82bca4dd396316d18302cd2baa3a9250a303f",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_data.c",
+   "size": 20090,
+   "sha256": "6806c473319095e24fd422a9156be7a19eea01c9f11ade5543782a25813c6e57",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_data.h",
+   "size": 1260,
+   "sha256": "ad200859ba61da621a82182bac9835dcc79f03e35d1ac91064c791676e1954c4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_defs.h",
+   "size": 8139,
+   "sha256": "ab5e553358945af3cc800eb05d5275eed5e678e7452b0d872b35d837c866d272",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_draw.c",
+   "size": 21724,
+   "sha256": "b13e6ac18a4e911875601c15ccc02b7f1958712f13e5edf85cf0134372623bce",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_draw.h",
+   "size": 2178,
+   "sha256": "9e8d667a90785e93b44547a94cd7c0f317e6fce199ab3d551f9346d6ef9465ee",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_local.h",
+   "size": 1140,
+   "sha256": "f0b87b3534d532b37b58386519de6b1d06328a580fe2af62f3de340aea95faeb",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_main.c",
+   "size": 15531,
+   "sha256": "f4b0a5f14ac46fe90f537553a9dce558d8cc2d0aa6aab6c53a8080598fda3ab9",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_main.h",
+   "size": 2928,
+   "sha256": "bfafe1bb3bfab0de24e14f463ed1162fdb28ce4a78f30d7a514e86ebfba359a6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_plane.c",
+   "size": 8160,
+   "sha256": "d16c45af2658781620254b4ce2bc6985980912a208b3cc7037986a142ee3c7a8",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_plane.h",
+   "size": 1431,
+   "sha256": "e792ae34f6440363cc1e7ed68a9d4880b8a1057fc5293aebfbcf4466c889d773",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_segs.c",
+   "size": 16890,
+   "sha256": "3c473ad15d4830bfe24be959cd3e2ce72e7a6bbb2a41bef93495a7f11ffd53b4",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_segs.h",
+   "size": 780,
+   "sha256": "4ed0b751b8a0db73b01cdd0f6ec24dafef61c1b403de2be83094cf84e93c26ae",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_sky.c",
+   "size": 1198,
+   "sha256": "5e7ea2b14c227ff7df297741e1be674e6a7865ce2eeab29c99ca12d1f3209ade",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_sky.h",
+   "size": 931,
+   "sha256": "cc53c08d1cc7ef042944a2f9d1924ebe27022b6ef172bee3e492d4cfd6e9240a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_state.h",
+   "size": 2348,
+   "sha256": "7ec040a913b05ec2c57ea33720fd600b702186701076faad5a4f135e65a562f6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_things.c",
+   "size": 20586,
+   "sha256": "584277754102354ebd9e9a9dfc804e99466adafff394444a272dd241e9c64024",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/r_things.h",
+   "size": 1551,
+   "sha256": "664ba8ac66b160e321dce8a00a9d29eea4f39643f20f7711f6d439286e58ef60",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/s_sound.c",
+   "size": 14465,
+   "sha256": "b11d6990c9308edf686a1c77bcca1eded7e3b5c0e233a918cb195861ca412101",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/s_sound.h",
+   "size": 1909,
+   "sha256": "08c6e17c15a86927f86e9e68fd16b8b7c7b50f7a11abd313e9905703969cd4d1",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/sha1.c",
+   "size": 8641,
+   "sha256": "1920c8f3c669f86678c250d997d2159c6d562f41414891e34544c331e45aef22",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/sha1.h",
+   "size": 1174,
+   "sha256": "cda0dd9326ef9bcf5622076fab20e7e420c8dfe2d173a9859cc7cddefb78804b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/sounds.c",
+   "size": 5113,
+   "sha256": "28d358a0b76ec79208773ce4f9644ac2624a3950a518a3dad1decc8697d57d71",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/sounds.h",
+   "size": 3803,
+   "sha256": "8a360f02c2bcb17c0fae62bf41317f91b785cd63ef7c9f35bc0cbbf708e9aa7a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/st_lib.c",
+   "size": 4691,
+   "sha256": "f30d72536657f369a4fea6c03e60122ee7d385d1062615c7e5a917c8c086c63c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/st_lib.h",
+   "size": 3320,
+   "sha256": "e0486603bc4154e87fb6c90cb4e669365f9c2e66a29e6c8296e8534d7e6223eb",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/st_stuff.c",
+   "size": 29750,
+   "sha256": "da145ef218df8f46cbfa23854dc6a993f80c53b15a9bbee628cebd3fb78d024b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/st_stuff.h",
+   "size": 1957,
+   "sha256": "7315a6067fe21c6b0b88be1c2eaca4f2e3623c7c24f4949bc30bcf0d71216772",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/statdump.c",
+   "size": 8416,
+   "sha256": "79ab0c3af80f05e01df1f80f37d4e3902387f9a69acf50118e763d3a46302761",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/statdump.h",
+   "size": 679,
+   "sha256": "15b7f0891cc6848d4f17bbb75508cb0f7ab1eee56067e7a8e556d0d151bf849b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/tables.c",
+   "size": 130242,
+   "sha256": "b20ffe17b3b32e6eb689199db0b314deea234091301f2c34dd82b3512b42c411",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/tables.h",
+   "size": 2423,
+   "sha256": "f37583bc957fb456c4229fb85a6cb57fece3d24c069df622c8c9690dd66d094a",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/v_patch.h",
+   "size": 1470,
+   "sha256": "e5300f9c7b7c762131569f0e9d906b30fabe1d90eec040ad5808561fe7ff7da0",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/v_video.c",
+   "size": 20873,
+   "sha256": "19d99cc57a49fb83a7357332a2a2338970633b477a883ffe61f9ee876ac13fe6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/v_video.h",
+   "size": 2998,
+   "sha256": "42f84f7588c2c33d6b7ba4297dedc83927063a39fb40f391df7399c8b05ad0e5",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_checksum.c",
+   "size": 2219,
+   "sha256": "95a62cd90d615d67cb4326aea446e516df68a2384827236c55b01e483afdc571",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_checksum.h",
+   "size": 812,
+   "sha256": "3ce1d2fcaf078d69d38bf7ae11e85c195463cf7da728c0546296eb3959b8b16c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_file.c",
+   "size": 1886,
+   "sha256": "c1da5ccf0ac64cbb3023730ffb79569d424b443de2e6064d081b0dea9566b6e6",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_file.h",
+   "size": 2031,
+   "sha256": "3d2fcf565ae7ed32f2000bf3517ae55d6311a2e71069c80d3aa54d6c267e2c3c",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_file_stdc.c",
+   "size": 2148,
+   "sha256": "515a68720dc0f4b3d66be0fd7831e5dc15d57d2015a2ff60613d26d120332237",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_main.c",
+   "size": 4607,
+   "sha256": "fc9768762a4f5d3ee487f08ac483ad7088e443c9291fd7d4696b5177b7770b10",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_main.h",
+   "size": 743,
+   "sha256": "9c8fc5515ef36b90e1ffd66a7934b94ac581ba7119f675037992f4ba9a6c4628",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_merge.h",
+   "size": 1220,
+   "sha256": "e8c2ba4f7f357fe265acde37122e42d6d4fd73bf135efcdb5b9af3043409ac34",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_wad.c",
+   "size": 12774,
+   "sha256": "5e3a6c495c5fc839f816ab6fb856272cd887ee4e9db67fbd6e0d339dd7847027",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/w_wad.h",
+   "size": 1606,
+   "sha256": "5fb042b3db5b20a09f2dd70134e734c26dd42230925c1dc9068274885bcc7d5e",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/wi_stuff.c",
+   "size": 33830,
+   "sha256": "881c934b7100507ce4141c74255c03ba381434632e233a34f7b98ff1c7ed4e03",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/wi_stuff.h",
+   "size": 1164,
+   "sha256": "82013f95fa7d59e1006f4f080d8bfedf69919571f57714415cf3413e049f273b",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/z_zone.c",
+   "size": 10396,
+   "sha256": "37b296f9ad28decc44b5bca9d38c6ea81ddbd8ab977c1d06f03fc7360e316423",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric/z_zone.h",
+   "size": 2096,
+   "sha256": "d392cb68bf7c05b5950db5556757fb9271e8be903674afa01ab4b6d9d767871d",
+   "kind": "text"
+  },
+  {
+   "path": "vendor/doomgeneric/doomgeneric.sln",
+   "size": 1416,
+   "sha256": "671cdd79944e4d1f7ee62d76d72e494e307fa2850fc82a9c08f4c76071be2c5c",
+   "kind": "base64",
+   "chunks": [
+    "deploy/encoded/vendor/doomgeneric/doomgeneric.sln.b64"
+   ]
+  }
+ ]
+}
