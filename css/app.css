@@ -1,0 +1,472 @@
+:root {
+  color-scheme: dark;
+  --bg: #120c0a;
+  --panel: #1c1410;
+  --ink: #f3e6d4;
+  --muted: #cbb8a4;
+  --amber: #e0a24a;
+  --amber-dim: #8a5a22;
+  --danger: #c4502a;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --vh: 100dvh;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  height: var(--vh);
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+button, a {
+  font: inherit;
+  color: inherit;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  height: var(--vh);
+}
+
+#topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+  padding: 4px 10px;
+  background: #0c0908;
+  border-bottom: 1px solid #2a1c14;
+  z-index: 5;
+}
+
+#topbar h1 {
+  margin: 0;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+#status {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+#status.ready {
+  color: #9dcea0;
+}
+
+#stage {
+  position: relative;
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #000;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #000;
+  touch-action: none;
+}
+
+#controls {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 210px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 8px;
+  padding: 8px 10px 12px;
+  background: linear-gradient(#16100d, #0e0a08);
+  z-index: 4;
+}
+
+.stick-zone {
+  position: relative;
+  min-height: 180px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(224, 162, 74, 0.18);
+}
+
+.stick-base {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 118px;
+  height: 118px;
+  margin: -59px 0 0 -59px;
+  border-radius: 50%;
+  border: 2px solid rgba(224, 162, 74, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.stick-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 52px;
+  height: 52px;
+  margin: -26px 0 0 -26px;
+  border-radius: 50%;
+  background: rgba(224, 162, 74, 0.85);
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+.look-hint, .stick-hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(243, 230, 212, 0.45);
+  pointer-events: none;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pad-btn {
+  border: 1px solid rgba(224, 162, 74, 0.4);
+  border-radius: 14px;
+  background: #2a1b14;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  min-height: 48px;
+}
+
+.pad-btn:active, .pad-btn.held {
+  background: var(--amber-dim);
+}
+
+.pad-btn.fire {
+  background: #6d2a18;
+  border-color: #d06a45;
+}
+
+.pad-btn.use {
+  background: #1e3a2c;
+  border-color: #6fbf8a;
+}
+
+#right-rail {
+  display: contents;
+}
+
+#menu-pad {
+  display: none;
+  position: absolute;
+  inset: 8px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+  z-index: 6;
+}
+
+body.menu-open #menu-pad {
+  display: grid;
+}
+
+body.menu-open #buttons,
+body.menu-open .stick-zone,
+body.menu-open #right-rail {
+  visibility: hidden;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(8, 6, 5, 0.82);
+  z-index: 8;
+}
+
+#overlay.hidden {
+  display: none;
+}
+
+.card {
+  width: min(420px, 100%);
+  background: var(--panel);
+  border: 1px solid #3a281c;
+  border-radius: 16px;
+  padding: 18px 16px 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  color: var(--amber);
+  font-size: 22px;
+}
+
+.card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+.card .actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card button, .card label.file-btn {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--amber);
+  color: #1a1008;
+  font-weight: 700;
+  text-align: center;
+}
+
+.card button.secondary, .card label.file-btn {
+  background: #2c211b;
+  color: var(--ink);
+  border: 1px solid #4a3426;
+}
+
+.card a {
+  color: var(--amber);
+}
+
+#wad-input {
+  display: none;
+}
+
+#error {
+  display: none;
+  margin-top: 10px;
+  color: #ffb4a4;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+body.controller-active #controls {
+  display: none;
+}
+
+body.controller-active #stage {
+  flex: 1;
+}
+
+/* Landscape: game stays clear in the center. Move sits in the left margin,
+   look and buttons sit in the right margin, so nothing covers the HUD. */
+@media (orientation: landscape) {
+  #app {
+    display: grid;
+    grid-template-columns: var(--left-rail, 120px) minmax(0, 1fr) var(--right-rail, 168px);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  #topbar {
+    position: relative;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background: #0c0908;
+    pointer-events: none;
+  }
+
+  #stage {
+    position: relative;
+    inset: auto;
+    grid-column: 2;
+    grid-row: 2;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+  }
+
+  #game {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  #controls {
+    display: contents;
+  }
+
+  #move-zone,
+  #right-rail,
+  #look-zone,
+  #buttons,
+  #menu-pad {
+    pointer-events: auto;
+  }
+
+  #move-zone {
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 0;
+    margin: 8px 6px;
+    background: rgba(0, 0, 0, 0.22);
+  }
+
+  #right-rail {
+    display: flex;
+    flex-direction: column;
+    grid-column: 3;
+    grid-row: 2;
+    min-width: 0;
+    min-height: 0;
+    gap: 8px;
+    padding: 8px 6px;
+  }
+
+  #look-zone {
+    flex: 1 1 42%;
+    width: auto;
+    height: auto;
+    min-height: 96px;
+    margin: 0;
+    background: rgba(0, 0, 0, 0.22);
+    border-color: rgba(224, 162, 74, 0.28);
+  }
+
+  #look-zone .stick-base {
+    opacity: 1;
+    width: 78px;
+    height: 78px;
+    margin: -39px 0 0 -39px;
+  }
+
+  #buttons {
+    flex: 1 1 54%;
+    height: auto;
+    min-height: 120px;
+    margin: 0;
+    gap: 5px;
+  }
+
+  .stick-base {
+    width: 84px;
+    height: 84px;
+    margin: -42px 0 0 -42px;
+  }
+
+  .stick-knob {
+    width: 38px;
+    height: 38px;
+    margin: -19px 0 0 -19px;
+  }
+
+  .pad-btn {
+    min-height: 36px;
+    font-size: 11px;
+    border-radius: 10px;
+  }
+
+  .stick-zone {
+    min-height: 0;
+  }
+
+  body.menu-open #menu-pad {
+    display: grid;
+    position: relative;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    inset: auto;
+    margin: 10px 12px;
+    z-index: 6;
+  }
+
+  body.controller-active #app {
+    grid-template-columns: 0 minmax(0, 1fr) 0;
+  }
+
+  body.controller-active #move-zone,
+  body.controller-active #right-rail,
+  body.controller-active #look-zone,
+  body.controller-active #buttons,
+  body.controller-active #menu-pad {
+    display: none;
+  }
+
+  body.controller-active #stage {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (orientation: portrait) {
+  #look-zone {
+    /* In portrait the right zone is the look pad sitting in the control deck. */
+  }
+
+  #controls {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  #move-zone { grid-column: 1; grid-row: 1; }
+  #look-zone { grid-column: 2; grid-row: 1; }
+  #buttons {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-height: 132px;
+  }
+
+  /* right-rail is display:contents, so look and buttons stay direct grid items. */
+}
+
+
+/* Desktop: keep a compact control deck, keyboard still works. */
+@media (hover: hover) and (pointer: fine) and (min-width: 900px) {
+  #controls {
+    min-height: 168px;
+  }
+}
