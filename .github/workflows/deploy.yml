@@ -1,0 +1,83 @@
+name: Deploy Pocket Doom
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy-pocket-doom
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.repository == 'bjincy/pocket-doom'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Assemble and verify site
+        run: python3 deploy/assemble.py "$RUNNER_TEMP/site"
+
+      - name: Commit assembled site to gh-pages
+        run: |
+          set -euo pipefail
+          site="$RUNNER_TEMP/site"
+          touch "$site/.nojekyll"
+          cd "$site"
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config core.autocrlf false
+          git checkout -q -b gh-pages
+          git add -A
+          git commit -q -m "Publish Pocket Doom from $GITHUB_SHA"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git"
+          echo "::add-mask::$GH_TOKEN"
+          if git ls-remote --exit-code "$remote" refs/heads/gh-pages >/dev/null 2>&1; then
+            git fetch -q "$remote" refs/heads/gh-pages
+            tree=$(git rev-parse 'HEAD^{tree}')
+            if [ "$tree" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+              echo "gh-pages already contains this site."
+              exit 0
+            fi
+            commit=$(git commit-tree "$tree" -p FETCH_HEAD -m "Publish Pocket Doom from $GITHUB_SHA")
+            git reset -q --soft "$commit"
+          fi
+          git push "$remote" HEAD:refs/heads/gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Check or enable GitHub Pages
+        id: pages
+        run: |
+          set -euo pipefail
+          if gh api "repos/$GITHUB_REPOSITORY/pages"; then
+            echo "Pages already enabled."
+          else
+            echo "Pages not found; enabling it for the gh-pages branch."
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages" \
+              -f build_type=legacy \
+              -f 'source[branch]=gh-pages' \
+              -f 'source[path]=/' || echo "::warning::Could not enable Pages through the API."
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Request a Pages build
+        run: |
+          set -u
+          sleep 10
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" \
+            || echo "::warning::Could not request a Pages build."
+          gh api "repos/$GITHUB_REPOSITORY/pages" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
