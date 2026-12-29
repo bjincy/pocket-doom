@@ -1,5 +1,7 @@
 # Pocket Doom
 
+> **Just a hobby project. I'm a regular guy tinkering with AI on my own and making my own things for fun.**
+
 Play Freedoom in a phone or desktop browser. After the first visit the app, engine, and game data are cached for offline play.
 
 ## What is included
